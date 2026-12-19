@@ -1,6 +1,8 @@
 # CanvasTTY Accounts
 
-> **Requires the CanvasTTY core with plugin API v2** (plugin services, launch contributors, session environments, decision hooks, plugin tools and card actions, and `launch.delegable`). CanvasTTY 1.7.0 and earlier do not have these extension points, so installing it there fails the manifest check.
+**Install in [CanvasTTY 2.0.0](https://github.com/howdeploy/CanvasTTY/releases/tag/v2.0.0)** · Plugin 0.1.1 · API v2
+
+In **Settings → Plugins**, paste `https://github.com/BIackFIame/canvastty-plugin-accounts` and choose **Inspect**. Review the permissions before installing. To start the service, review its native code separately under **Settings → Agents → Extension native code**.
 
 [Русский](README.ru.md)
 
@@ -79,3 +81,9 @@ npm test
 ```
 
 After editing source files or either README, run `npm install`, then `npm run build` and repeat `npm test`. The build refreshes file sizes and SHA-256 digests in the [manifest](canvastty.plugin.json).
+
+To run integration checks, point to a local CanvasTTY checkout at tag `v2.0.0`.
+
+```sh
+CANVASTTY_REPO=/path/to/CanvasTTY npm test
+```

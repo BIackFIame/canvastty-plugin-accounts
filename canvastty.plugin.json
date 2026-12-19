@@ -2,7 +2,7 @@
   "apiVersion": 2,
   "id": "canvastty-accounts",
   "name": "CanvasTTY Accounts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Any agent on any model: run Claude Code, Codex, OpenCode, Qwen Code or Kimi on a local Ollama model, Ollama Cloud, Z.AI, MiniMax, OpenRouter or any compatible API, chosen per launch as a Model account, with reasoning effort per launch. Orchestrators list and pick accounts for subagents. The agents' own sign-ins and ~/.claude, ~/.codex, ~/.ollama stay untouched.",
   "description.ru": "Любой агент на любой модели: Claude Code, Codex, OpenCode, Qwen Code или Kimi на локальной модели Ollama, в Ollama Cloud, Z.AI, MiniMax, OpenRouter или любом совместимом API — учётная запись модели выбирается при запуске, как и глубина рассуждений. Оркестраторы видят и выбирают учётные записи для субагентов. Собственные входы агентов и ~/.claude, ~/.codex, ~/.ollama не меняются.",
   "author": "CanvasTTY contributors",
@@ -15,13 +15,13 @@
   "coreFiles": [
     {
       "path": "README.md",
-      "bytes": 5902,
-      "sha256": "7feea5fd82dac26bd6574323d7118faaa3cbab2b958d99239f1fdce7dd17eea0"
+      "bytes": 6130,
+      "sha256": "12f8218127d2f8f8e79bdb04b2b1d3dc04674e878c55d971d68a4b4cb9d526cc"
     },
     {
       "path": "README.ru.md",
-      "bytes": 9052,
-      "sha256": "5a2f23a22b24416639b03019fe688d4e7a55c0d949156058435974aacdf5a2af"
+      "bytes": 9289,
+      "sha256": "f9d4c4914660de23d3c0d73e85086fc35677c8a0fc3498344cd4b829c8bc53e8"
     },
     {
       "path": "services/accounts.mjs",
@@ -188,5 +188,8 @@
       }
     }
   ],
-  "settingsContribution": "settings"
+  "settingsContribution": "settings",
+  "platforms": [
+    "canvastty"
+  ]
 }
